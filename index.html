@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Нейросети сегодня: понятные объяснения, реальные примеры и новости искусственного интеллекта без хайпа."
+      content="Большой понятный гид по нейросетям: виды ИИ, реальные задачи, выбор инструментов, примеры запросов и правила безопасности."
     />
     <meta name="theme-color" content="#f5f2eb" />
     <title>НЕЙРО / СЕГОДНЯ — нейросети простым языком</title>
@@ -28,9 +28,10 @@
         <span></span><span></span><span class="sr-only">Открыть меню</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
-        <a href="#about">О нейросетях</a>
+        <a href="#types">Виды ИИ</a>
         <a href="#work">Применение</a>
-        <a href="#services">Как устроено</a>
+        <a href="#toolkit">Инструменты</a>
+        <a href="#prompt-lab">Практика</a>
         <a class="nav-cta" href="#contact">Начать разбираться <span aria-hidden="true">↘</span></a>
       </nav>
     </header>
@@ -65,7 +66,7 @@
       </section>
 
       <section class="intro section-wrap" id="about">
-        <p class="eyebrow">01 — Что происходит</p>
+          <p class="eyebrow">01 — Что происходит</p>
         <div class="intro-content">
           <h2>Нейросети меняют правила.<br /><span>Разберёмся, как именно.</span></h2>
           <div class="intro-aside">
@@ -81,9 +82,42 @@
         </div>
       </section>
 
+      <section class="types section-wrap" id="types">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 — Карта возможностей</p><h2>Одна технология.<br />Много форм.</h2></div>
+          <p>Разные модели обучены<br />на разные типы задач.</p>
+        </div>
+        <div class="type-grid">
+          <article class="type-card type-text">
+            <span class="type-mark">Aa</span><span class="type-index">01 / ЯЗЫК</span>
+            <h3>Текстовые модели</h3>
+            <p>Пишут черновики, объясняют сложные темы, переводят, суммируют и помогают искать идеи.</p>
+            <span class="type-example"><b>Попробуйте:</b> «Сократи этот текст до 5 тезисов»</span>
+          </article>
+          <article class="type-card type-image">
+            <span class="type-mark">◉</span><span class="type-index">02 / ВИЗУАЛ</span>
+            <h3>Изображения и видео</h3>
+            <p>Создают иллюстрации и ролики по описанию, редактируют изображения и помогают с раскадровкой.</p>
+            <span class="type-example"><b>Попробуйте:</b> опишите сцену, стиль и формат</span>
+          </article>
+          <article class="type-card type-audio">
+            <span class="type-mark">♫</span><span class="type-index">03 / ЗВУК</span>
+            <h3>Речь и аудио</h3>
+            <p>Распознают речь, делают расшифровки, озвучивают текст и помогают обработать звук.</p>
+            <span class="type-example"><b>Попробуйте:</b> превратите запись встречи в план</span>
+          </article>
+          <article class="type-card type-data">
+            <span class="type-mark">{ }</span><span class="type-index">04 / ДАННЫЕ</span>
+            <h3>Код и анализ</h3>
+            <p>Объясняют фрагменты кода, помогают найти ошибки и выделяют закономерности в таблицах.</p>
+            <span class="type-example"><b>Важно:</b> проверяйте результат перед запуском</span>
+          </article>
+        </div>
+      </section>
+
       <section class="work section-wrap" id="work">
         <div class="section-heading">
-          <div><p class="eyebrow">02 — В жизни и работе</p><h2>Что умеет<br />ИИ сегодня</h2></div>
+          <div><p class="eyebrow">03 — В жизни и работе</p><h2>Что умеет<br />ИИ сегодня</h2></div>
           <p>Не фантастика — сценарии,<br />которые уже доступны.</p>
         </div>
         <div class="project-grid">
@@ -114,9 +148,37 @@
         </div>
       </section>
 
+      <section class="toolkit section-wrap" id="toolkit">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 — Выбор инструмента</p><h2>Начните с задачи,<br />а не с бренда</h2></div>
+          <p>Сначала определите, что нужно сделать.<br />Потом подбирайте сервис.</p>
+        </div>
+        <div class="toolkit-grid">
+          <article class="toolkit-card">
+            <span class="toolkit-tag">ЕСЛИ НУЖЕН ТЕКСТ</span>
+            <h3>Чат-помощник</h3>
+            <p>Подойдёт для идей, объяснений, черновиков писем и работы с текстом.</p>
+            <div class="toolkit-foot"><span>Проверьте факты и тон</span><span>↗</span></div>
+          </article>
+          <article class="toolkit-card toolkit-card-lime">
+            <span class="toolkit-tag">ЕСЛИ НУЖНО СОЗДАТЬ</span>
+            <h3>Генератор медиа</h3>
+            <p>Для набросков изображений, визуальных концепций, звуковых идей и видео.</p>
+            <div class="toolkit-foot"><span>Уточните права на результат</span><span>↗</span></div>
+          </article>
+          <article class="toolkit-card toolkit-card-orange">
+            <span class="toolkit-tag">ЕСЛИ НУЖНО РАЗОБРАТЬ</span>
+            <h3>Аналитический ИИ</h3>
+            <p>Помогает структурировать документы, находить темы и работать с данными.</p>
+            <div class="toolkit-foot"><span>Не загружайте секретное</span><span>↗</span></div>
+          </article>
+        </div>
+        <p class="toolkit-note"><span>↗</span> Условия, функции и тарифы сервисов меняются. Перед использованием проверьте настройки приватности и ограничения выбранного инструмента.</p>
+      </section>
+
       <section class="services section-wrap" id="services">
         <div class="section-heading">
-          <div><p class="eyebrow">03 — На пальцах</p><h2>Как работает<br />нейросеть</h2></div>
+          <div><p class="eyebrow">05 — На пальцах</p><h2>Как работает<br />нейросеть</h2></div>
           <p>Модель учится на примерах,<br />находит закономерности и генерирует ответ.</p>
         </div>
         <div class="service-list">
@@ -127,9 +189,62 @@
         </div>
       </section>
 
+      <section class="prompt-lab section-wrap" id="prompt-lab">
+        <div class="prompt-heading">
+          <div><p class="eyebrow">06 — Мини-практика</p><h2>Хороший запрос —<br /><span>половина результата.</span></h2></div>
+          <p>Соберите основу запроса. Она останется в вашем браузере и никуда не отправится.</p>
+        </div>
+        <div class="prompt-layout">
+          <form class="prompt-form" id="prompt-form">
+            <label for="prompt-goal">Что нужно сделать?</label>
+            <textarea id="prompt-goal" name="goal" rows="3" placeholder="Например: подготовить план поста о городском саде" required></textarea>
+            <label for="prompt-context">Добавьте контекст <span>(необязательно)</span></label>
+            <input id="prompt-context" name="context" type="text" placeholder="Для кого, зачем, какие есть условия?" />
+            <label for="prompt-format">В каком виде нужен ответ?</label>
+            <select id="prompt-format" name="format">
+              <option value="короткий список шагов">Короткий список шагов</option>
+              <option value="структурированный текст с заголовками">Текст с заголовками</option>
+              <option value="таблица с вариантами и пояснениями">Таблица с вариантами</option>
+              <option value="чёткий черновик, который можно доработать">Черновик для доработки</option>
+            </select>
+            <button class="button-primary prompt-submit" type="submit">Собрать запрос <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="prompt-result">
+            <div class="prompt-result-head"><span>ВАШ ЗАПРОС</span><span class="prompt-live">ЛОКАЛЬНО</span></div>
+            <div class="prompt-output" id="prompt-output" aria-live="polite">
+              <p class="prompt-placeholder">Заполните поля слева — здесь появится готовая формулировка.</p>
+            </div>
+            <button class="copy-prompt" id="copy-prompt" type="button" disabled>Скопировать текст <span aria-hidden="true">⧉</span></button>
+            <p class="copy-status" id="copy-status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="prompt-tips"><span>ЦЕЛЬ</span><span>КОНТЕКСТ</span><span>ФОРМАТ</span><span>ПРОВЕРКА</span></div>
+      </section>
+
+      <section class="safety section-wrap" id="safety">
+        <div class="section-heading">
+          <div><p class="eyebrow">07 — Цифровая гигиена</p><h2>Пользуйтесь ИИ.<br /><span>Не отдавайте ему всё.</span></h2></div>
+          <p>Несколько простых правил<br />сохранят время и данные.</p>
+        </div>
+        <div class="safety-grid">
+          <article class="safety-card">
+            <span class="safety-symbol">01</span><h3>Берегите данные</h3>
+            <p>Не вставляйте пароли, данные карт, личные документы и внутренние материалы компании в незнакомые сервисы.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-symbol">02</span><h3>Проверяйте важное</h3>
+            <p>Модель может уверенно ошибаться. Перепроверьте медицинские, юридические, финансовые и другие значимые советы.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-symbol">03</span><h3>Оставляйте за собой выбор</h3>
+            <p>Используйте ответ как вариант или черновик. Оценивайте контекст, авторство и возможные последствия.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="faq section-wrap" id="faq">
         <div class="section-heading">
-          <div><p class="eyebrow">04 — Частые вопросы</p><h2>Без магии.<br />И без паники.</h2></div>
+          <div><p class="eyebrow">08 — Частые вопросы</p><h2>Без магии.<br />И без паники.</h2></div>
           <p>Короткие ответы, чтобы<br />начать уверенно.</p>
         </div>
         <div class="faq-list">
@@ -145,13 +260,21 @@
             <summary><span>Нужно ли уметь программировать?</span><b aria-hidden="true">+</b></summary>
             <p>Нет. С многими инструментами можно общаться обычным языком. Чёткая задача и контекст обычно полезнее сложных технических формулировок.</p>
           </details>
+          <details>
+            <summary><span>Нейросети заменят специалистов?</span><b aria-hidden="true">+</b></summary>
+            <p>ИИ автоматизирует отдельные задачи, но качество результата зависит от целей, контекста и человеческой проверки. Полезнее оценивать конкретные процессы, а не ждать одного универсального ответа.</p>
+          </details>
+          <details>
+            <summary><span>Можно ли загружать рабочие документы?</span><b aria-hidden="true">+</b></summary>
+            <p>Сначала уточните правила вашей организации и настройки хранения данных у сервиса. Если сомневаетесь, удалите личные сведения или используйте обезличенный пример.</p>
+          </details>
         </div>
       </section>
 
       <section class="contact section-wrap" id="contact">
         <div class="contact-stamp">ЛЮБОПЫТСТВО<br />ЛУЧШЕ<br /><span>ХАЙПА</span> ✳</div>
         <div class="contact-copy">
-          <p class="eyebrow">05 — Ваш первый шаг</p>
+          <p class="eyebrow">09 — Ваш первый шаг</p>
           <h2>Начните<br />с малого<span>.</span></h2>
           <p>Выберите одну небольшую задачу, попробуйте ИИ и оцените результат. Не загружайте личные или конфиденциальные данные.</p>
           <a class="contact-email" href="#work">Выбрать задачу для старта <span>↗</span></a>
